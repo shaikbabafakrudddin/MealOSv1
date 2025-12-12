@@ -1,0 +1,8 @@
+{
+  "name": "ChefOS",
+  "description": "An elite multimodal kitchen assistant that analyzes your ingredients and generates tactical culinary battle plans.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
